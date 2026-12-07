@@ -1,4 +1,3 @@
-
 # AI Job Market Intelligence (2020–2026)
 
 ## Project Overview
@@ -21,7 +20,7 @@ The objective is to transform raw job market data into meaningful insights using
 | Tool | Purpose |
 |---|---|
 | Excel | Data cleaning and preliminary analysis |
-| Python | Data inspection, cleaning and exploratory analysis |
+| Python | Data inspection, cleaning, and exploratory analysis |
 | MySQL | Data validation and SQL analysis |
 | Tableau Public | Interactive dashboards and visualization |
 | GitHub | Project documentation and version control |
@@ -31,16 +30,17 @@ The objective is to transform raw job market data into meaningful insights using
 1. **Data Collection:** Obtained the AI job market dataset from Kaggle.
 2. **Data Cleaning:** Inspected and cleaned the dataset using Excel and Python.
 3. **Data Analysis:** Performed SQL queries using MySQL.
-4. **Exploratory Data Analysis:** Analyzed salary, skills, demand and risk patterns.
+4. **Exploratory Data Analysis:** Analyzed salary, skills, demand, and risk patterns.
 5. **Data Visualization:** Created three interactive Tableau dashboards.
 6. **Documentation:** Organized project files and documented findings.
 
 ## Dataset Information
 
-- Dataset: AI Job Market Trends and Salaries (2020–2026)
-- Source: [Kaggle Dataset](https://www.kaggle.com/datasets/hussnainmamoon1/ai-job-market-trends-and-salaries-20202026)
-- Total Records: 6,921
-- Total Columns: 24
+- **Dataset:** AI Job Market Trends and Salaries (2020–2026)
+- **Source:** [Kaggle Dataset](https://www.kaggle.com/datasets/hussnainmamoon1/ai-job-market-trends-and-salaries-20202026)
+- **Total Records:** 6,921
+- **Total Columns:** 24
+- **Salary Basis:** Annual USD
 
 ## Key Findings
 
@@ -52,17 +52,21 @@ The objective is to transform raw job market data into meaningful insights using
 - NLP/LLM roles had the highest average salary among AI role categories.
 - Medium AI disruption risk represented the largest share of records.
 
+**Note:** All salary figures are expressed in annual USD.
+
 ## Tableau Dashboards
 
 ### Dashboard 1: AI Job Market Overview
-Explores overall job market trends, job distribution, salary patterns, geographical distribution and high-demand roles.
+
+Explores overall job market trends, job distribution, salary patterns, geographical distribution, and high-demand roles.
 
 ### Dashboard 2: Salary & Skills Analysis
-Analyzes salary differences across AI roles, experience levels, job titles, remote work types and company sizes, along with the most required skills.
+
+Analyzes salary differences across AI roles, experience levels, job titles, remote work types, and company sizes, along with the most required skills.
 
 ### Dashboard 3: AI Disruption Risk Analysis
-Examines AI disruption risk distribution across experience levels, AI role categories and company sizes.
 
+Examines AI disruption risk distribution across experience levels, AI role categories, and company sizes.
 
 **Tableau Public Dashboard Link:** [View Interactive Dashboards](https://public.tableau.com/app/profile/tanuja.koli2024/viz/AIJobMarketIntelligenceSalarySkillsAIRiskAnalysis/Story1?publish=yes)
 
@@ -89,9 +93,9 @@ AI-Job-Market-Intelligence/
 
 ## Conclusion
 
-This project demonstrates an end-to-end data analytics workflow, covering data cleaning, exploratory analysis, SQL querying, business insights and interactive dashboard development.
+This project demonstrates an end-to-end data analytics workflow, covering data cleaning, exploratory analysis, SQL querying, business insights, and interactive dashboard development.
 
-It showcases practical skills in Excel, Python, MySQL and Tableau through a real-world analytical project.
+It showcases practical skills in Excel, Python, MySQL, and Tableau through a real-world analytical project.
 
 ---
 
