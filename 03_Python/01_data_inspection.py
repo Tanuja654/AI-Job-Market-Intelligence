@@ -13,7 +13,7 @@ print("All libraries imported successfully!")
 # Load the dataset
 
 
-file_path = r"C:\Users\tanuj\OneDrive\Desktop\PROJECTS\2] AI_Job_Market_Intelligence_Project_Folders\01_Dataset\ai_job_market_salary_global_2020_2026_01.csv"
+file_path = r"../01_Dataset/ai_job_market_salary_global_2020_2026_01.csv"
 
 df = pd.read_csv(file_path)
 
@@ -202,7 +202,8 @@ print((df["industry"] == "Unknown").sum())
 
 # Save cleaned dataset
 
-output_path = r"C:\Users\tanuj\OneDrive\Desktop\PROJECTS\2] AI_Job_Market_Intelligence_Project_Folders\03_Python\ai_job_market_cleaned.csv"
+output_path = r"ai_job_market_cleaned.csv"
+
 
 df.to_csv(output_path, index=False)
 
@@ -569,7 +570,7 @@ skill_frequency = skill_counts.reset_index()
 skill_frequency.columns = ["Skill", "Job_Count"]
 
 skill_frequency.to_csv(
-    r"C:\Users\tanuj\OneDrive\Desktop\PROJECTS\2] AI_Job_Market_Intelligence_Project_Folders\03_Python\skill_frequency.csv",
+    r"skill_frequency.csv",
     index=False
 )
 
