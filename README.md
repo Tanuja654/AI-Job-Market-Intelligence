@@ -63,7 +63,8 @@ Analyzes salary differences across AI roles, experience levels, job titles, remo
 ### Dashboard 3: AI Disruption Risk Analysis
 Examines AI disruption risk distribution across experience levels, AI role categories and company sizes.
 
-**Tableau Public Dashboard Link:** Add your published Tableau Public URL here.
+
+**Tableau Public Dashboard Link:** [View Interactive Dashboards](https://public.tableau.com/app/profile/tanuja.koli2024/viz/AIJobMarketIntelligenceSalarySkillsAIRiskAnalysis/Story1?publish=yes)
 
 ## Project Structure
 
